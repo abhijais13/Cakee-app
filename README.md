@@ -5,10 +5,11 @@ Android bakery & cake shop management app built with Kotlin and Jetpack Compose.
 ## Download Android APK from GitHub
 
 1. Push this repository to GitHub using the **GitHub** button in AI Studio.
-2. GitHub Actions (`.github/workflows/build-apk.yml`) will automatically build **`PoonamCake-android.apk`** and attach it to **Releases** (`latest`) as well as the **Actions** artifacts.
-3. On your Android device, open the repository's **Releases** page, download `PoonamCake-android.apk`, and allow installation from your browser/file manager if prompted.
+2. GitHub Actions (`.github/workflows/build-apk.yml`) automatically builds **`PoonamCake-android.apk`**.
+3. You can download **`PoonamCake-android-apk`** directly from the **Actions** tab on any successful workflow run, or from **Releases** (`latest`) when repository **Settings → Actions → General → Workflow permissions** is set to **Read and write permissions**.
+4. On your Android device, download `PoonamCake-android.apk` and allow installation from your browser or file manager if prompted.
 
-You can also export an APK or AAB directly from the AI Studio settings menu.
+You can also generate an APK or AAB directly from the AI Studio settings menu.
 
 ## iOS Compatibility Note
 
