@@ -1,11 +1,15 @@
-<div align="center">
+# Poonam Cake
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Android bakery & cake shop management app built with Kotlin and Jetpack Compose.
 
-  <h1>Built with AI Studio</h2>
+## Download Android APK from GitHub
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. Push this repository to GitHub using the **GitHub** button in AI Studio.
+2. GitHub Actions (`.github/workflows/build-apk.yml`) will automatically build **`PoonamCake-android.apk`** and attach it to **Releases** (`latest`) as well as the **Actions** artifacts.
+3. On your Android device, open the repository's **Releases** page, download `PoonamCake-android.apk`, and allow installation from your browser/file manager if prompted.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+You can also export an APK or AAB directly from the AI Studio settings menu.
 
-</div>
+## iOS Compatibility Note
+
+`.apk` files are **Android-only** installation packages and cannot run or be installed on iOS (iPhone/iPad). iOS requires a separate Xcode/Swift `.ipa` build distributed via TestFlight or the App Store, or a web/PWA build.

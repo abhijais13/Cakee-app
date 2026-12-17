@@ -1,0 +1,6 @@
+{
+  "name": "Poonam Cake",
+  "description": "Artisanal bakery and cake shop POS, expense tracker, barcode scanner, and delivery reminder app for Poonam Cake.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
